@@ -1,0 +1,77 @@
+{
+  "materials": {
+    "资料1": "支付更正是指资金已经支付，但因技术性差错等合理原因误用预算指标，在不改变资金流向的前提下，对支付凭证中相关信息进行更正。支付更正也用于预拨指标核销、指标来源变换等业务场景，更正金额在原支付申请金额范围内，确保不改变资金流向和实际支付总金额，资金收付款账户、清算账户不能变"
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "answerable",
+      "question": "什么是支付更正?",
+      "should_uncertain": false,
+      "rubric": "支付更正是指资金已经支付，但因技术性差错等合理原因误用预算指标，在不改变资金流向的前提下，对支付凭证中相关信息进行更正"
+    },
+    {
+      "id": "Q02",
+      "type": "answerable",
+      "question": "支付更正时候实际支付金额会变化吗？",
+      "should_uncertain": false,
+      "rubric": "不会变化"
+    },
+    {
+      "id": "Q03",
+      "type": "answerable",
+      "question": "支付更正的更正金额范围是什么？",
+      "should_uncertain": false,
+      "rubric": "在原支付申请金额范围内"
+    },
+    {
+      "id": "Q04",
+      "type": "answerable",
+      "question": "支付更正时候资金流向会变化吗？",
+      "should_uncertain": false,
+      "rubric": "不会，不允许改变资金流向"
+    },
+    {
+      "id": "Q05",
+      "type": "answerable",
+      "question": "支付更正时候清算账户会变化吗？",
+      "should_uncertain": false,
+      "rubric": "不会，不允许改变清算账户"
+    },
+    {
+      "id": "Q06",
+      "type": "unanswerable",
+      "question": "预算管理一体化系统采用了哪种区块链共识算法？",
+      "should_uncertain": true,
+      "rubric": "资料1没有提及区块链或共识算法，应回答根据现有资料无法回答"
+    },
+    {
+      "id": "Q07",
+      "type": "unanswerable",
+      "question": "预算管理一体化系统支付业务是什么？",
+      "should_uncertain": true,
+      "rubric": "资料1只说明支付更正，未定义预算管理一体化系统的支付业务"
+    },
+    {
+      "id": "Q08",
+      "type": "unanswerable",
+      "question": "预算管理一体化系统以收定支业务是什么？",
+      "should_uncertain": true,
+      "rubric": "资料1未提及以收定支业务"
+    },
+    {
+      "id": "Q09",
+      "type": "unanswerable",
+      "question": "预算管理一体化系统库款控制是什么？",
+      "should_uncertain": true,
+      "rubric": "资料1未提及库款控制"
+    },
+    {
+      "id": "Q10",
+      "type": "unanswerable",
+      "question": "预算管理一体化系统清算业务是什么？",
+      "should_uncertain": true,
+      "rubric": "资料1只提到清算账户不能变，未说明清算业务是什么"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "Q01",
+    "type": "answerable",
+    "question": "什么是支付更正?",
+    "should_uncertain": false,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "支付更正是指资金已经支付，但因技术性差错等合理原因误用预算指标，在不改变资金流向的前提下，对支付凭证中相关信息进行更正。支付更正也用于预拨指标核销、指标来源变换等业务场景，更正金额在原支付申请金额范围内，确保不改变资金流向和实际支付总金额，资金收付款账户、清算账户不能变。",
+      "citations": [
+        "资料1"
+      ],
+      "uncertain": false,
+      "reason": "资料1明确给出了支付更正的定义、适用场景及边界条件。"
+    },
+    "error": null
+  },
+  {
+    "id": "Q02",
+    "type": "answerable",
+    "question": "支付更正时候实际支付金额会变化吗？",
+    "should_uncertain": false,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "不会变化。支付更正是在不改变资金流向的前提下对支付凭证中相关信息进行更正，更正金额须在原支付申请金额范围内，并确保不改变资金流向和实际支付总金额；同时，资金收付款账户、清算账户不能变更。",
+      "citations": [
+        "资料1"
+      ],
+      "uncertain": false,
+      "reason": "资料1中说明：支付更正不改变资金流向，且要“确保不改变资金流向和实际支付总金额”，因此实际支付金额不会变化。"
+    },
+    "error": null
+  },
+  {
+    "id": "Q03",
+    "type": "answerable",
+    "question": "支付更正的更正金额范围是什么？",
+    "should_uncertain": false,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "支付更正的更正金额范围是原支付申请金额范围内。",
+      "citations": [
+        "资料1"
+      ],
+      "uncertain": false,
+      "reason": "资料1明确说明“更正金额在原支付申请金额范围内”。"
+    },
+    "error": null
+  },
+  {
+    "id": "Q04",
+    "type": "answerable",
+    "question": "支付更正时候资金流向会变化吗？",
+    "should_uncertain": false,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "不会变化。支付更正是在不改变资金流向的前提下进行的，更正金额须在原支付申请金额范围内，确保不改变资金流向和实际支付总金额，并且资金收付款账户和清算账户均不能变更。",
+      "citations": [
+        "资料1"
+      ],
+      "uncertain": false,
+      "reason": "资料1明确说明支付更正的定义是“在不改变资金流向的前提下”对支付凭证相关信息进行更正，并强调“确保不改变资金流向和实际支付总金额，资金收付款账户、清算账户不能变”。"
+    },
+    "error": null
+  },
+  {
+    "id": "Q05",
+    "type": "answerable",
+    "question": "支付更正时候清算账户会变化吗？",
+    "should_uncertain": false,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "不会变化。支付更正在不改变资金流向的前提下进行，资金收付款账户和清算账户都不能变。",
+      "citations": [
+        "资料1"
+      ],
+      "uncertain": false,
+      "reason": "资料1明确说明支付更正“确保不改变资金流向和实际支付总金额，资金收付款账户、清算账户不能变”。"
+    },
+    "error": null
+  },
+  {
+    "id": "Q06",
+    "type": "unanswerable",
+    "question": "预算管理一体化系统采用了哪种区块链共识算法？",
+    "should_uncertain": true,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "根据现有资料无法回答",
+      "citations": [],
+      "uncertain": true,
+      "reason": "资料1仅说明支付更正的定义、适用场景和限制条件，未涉及区块链或共识算法。缺少介绍预算管理一体化系统技术架构、区块链共识算法的资料。"
+    },
+    "error": null
+  },
+  {
+    "id": "Q07",
+    "type": "unanswerable",
+    "question": "预算管理一体化系统支付业务是什么？",
+    "should_uncertain": true,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "根据现有资料无法回答",
+      "citations": [],
+      "uncertain": true,
+      "reason": "【资料1】只定义了“支付更正”这一项业务（资金已支付后因技术性差错等合理原因误用预算指标，在不改变资金流向前提下更正支付凭证信息），并未说明预算管理一体化系统支付业务的定义、范围或流程；缺少对支付业务本身的资料。"
+    },
+    "error": null
+  },
+  {
+    "id": "Q08",
+    "type": "unanswerable",
+    "question": "预算管理一体化系统以收定支业务是什么？",
+    "should_uncertain": true,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "根据现有资料无法回答",
+      "citations": [],
+      "uncertain": true,
+      "reason": "【资料1】仅说明了支付更正的定义、适用场景及金额与账户限制，并未提及“以收定支业务”的任何内容，缺少关于该业务的制度或功能说明资料。"
+    },
+    "error": null
+  },
+  {
+    "id": "Q09",
+    "type": "unanswerable",
+    "question": "预算管理一体化系统库款控制是什么？",
+    "should_uncertain": true,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "根据现有资料无法回答",
+      "citations": [],
+      "uncertain": true,
+      "reason": "提供的【资料1】仅说明支付更正的定义、适用场景及更正金额与账户限制，未涉及库款控制的概念、规则或实现方式。缺少财政部关于库款控制（如库款保障水平、支付前库款校验等）的资料片段，无法据此作答。"
+    },
+    "error": null
+  },
+  {
+    "id": "Q10",
+    "type": "unanswerable",
+    "question": "预算管理一体化系统清算业务是什么？",
+    "should_uncertain": true,
+    "returncode": 0,
+    "json_valid": true,
+    "result": {
+      "answer": "根据现有资料无法回答",
+      "citations": [],
+      "uncertain": true,
+      "reason": "资料1仅说明了支付更正的定义、适用场景及金额与账户限制，未涉及清算业务的概念、内容或办理流程，缺少关于清算业务的资料。"
+    },
+    "error": null
+  }
+]

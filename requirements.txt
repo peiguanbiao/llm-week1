@@ -1,0 +1,4 @@
+openai>=1.50,<3
+python-dotenv>=1.0,<2
+pydantic>=2.0,<3
+fastapi>=0.110,<1
