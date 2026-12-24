@@ -25,7 +25,7 @@ llm-week1/
 ├─ eval/
 │  ├─ questions.json     # 10 道题：5 可答 / 5 应拒答
 │  └─ results.json       # 评测结果
-├─ notes/                # Day 1～4 学习笔记
+├─ notes/                # Day 1～4 笔记 + week1.md 周复盘
 ├─ requirements.txt
 ├─ .env.example          # 只提交它，不提交 .env
 └─ .gitignore
